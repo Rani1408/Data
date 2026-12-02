@@ -1,0 +1,32 @@
+[
+    {
+        "p_Rel_url" : "https://raw.githubusercontent.com/Rani1408/Data/refs/heads/main/sales_data_sample.csv",
+        "p_sink_folder" : "sales_data_sample",
+         p_sink_file" : "sales_data_sample.csv"
+    },
+    {
+        "p_Rel_url" : "https://raw.githubusercontent.com/Rani1408/Data/refs/heads/main/pima-indians-diabetes.data.csv",
+        "p_sink_folder" : "pima-indians-diabetes.data",
+         p_sink_file" : "pima-indians-diabetes.data.csv"
+    },
+    {
+        "p_Rel_url" : "https://raw.githubusercontent.com/Rani1408/Data/refs/heads/main/delivery_time.csv",
+        "p_sink_folder" : "delivery_time",
+         p_sink_file" : "delivery_time.csv"
+    },
+    {
+        "p_Rel_url" : "https://raw.githubusercontent.com/Rani1408/Data/refs/heads/main/Salary_Data.csv",
+        "p_sink_folder" : "Salary_Data",
+         p_sink_file" : "Salary_Data.csv"
+    },
+    {
+        "p_Rel_url" : "https://raw.githubusercontent.com/Rani1408/Data/refs/heads/main/Cars.csv",
+        "p_sink_folder" : "cars",
+         p_sink_file" : "cars.csv"
+    },
+]
+
+
+
+
+         
